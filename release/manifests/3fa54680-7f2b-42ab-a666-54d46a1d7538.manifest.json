@@ -1,0 +1,55 @@
+{
+  "id": "3fa54680-7f2b-42ab-a666-54d46a1d7538",
+  "alias": "NphFooterWebPart",
+  "componentType": "WebPart",
+  "version": "0.0.1",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": [
+    "SharePointWebPart",
+    "TeamsPersonalApp",
+    "TeamsTab",
+    "SharePointFullPage"
+  ],
+  "supportsThemeVariants": true,
+  "preconfiguredEntries": [
+    {
+      "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+      "group": {
+        "default": "Advanced"
+      },
+      "title": {
+        "default": "NPHFooter"
+      },
+      "description": {
+        "default": "NPHFooter description"
+      },
+      "officeFabricIconFontName": "Page",
+      "properties": {
+        "description": "NPHFooter"
+      }
+    }
+  ],
+  "loaderConfig": {
+    "internalModuleBaseUrls": [
+      "<!-- PATH TO CDN -->"
+    ],
+    "entryModuleId": "nph-footer-web-part",
+    "scriptResources": {
+      "nph-footer-web-part": {
+        "type": "path",
+        "path": "nph-footer-web-part_deca0c57f718d667650f.js"
+      },
+      "@microsoft/sp-core-library": {
+        "type": "component",
+        "id": "7263c7d0-1d6a-45ec-8d85-d4d1d234171b",
+        "version": "1.21.1"
+      },
+      "@microsoft/sp-webpart-base": {
+        "type": "component",
+        "id": "974a7777-0990-4136-8fa6-95d80114c2e0",
+        "version": "1.21.1"
+      }
+    }
+  }
+}

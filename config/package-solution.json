@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "nph-footer-client-side-solution",
+    "id": "66f02be4-7f02-486a-bb22-f38f08a74556",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "NPHFooter description"
+      },
+      "longDescription": {
+        "default": "NPHFooter description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "nph-footer Feature",
+        "description": "The feature that activates elements of the nph-footer solution.",
+        "id": "d4092744-0d86-48be-8ce1-2b3bc4b5b8bc",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/nph-footer.sppkg"
+  }
+}

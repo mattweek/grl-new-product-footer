@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "nph-footer-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/nphFooter/NphFooterWebPart.js",
+          "manifest": "./src/webparts/nphFooter/NphFooterWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "NphFooterWebPartStrings": "lib/webparts/nphFooter/loc/{locale}.js"
+  }
+}
